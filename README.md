@@ -164,4 +164,4 @@ flutter build apk --release
 
 ## 👤 Author
 
-Made for **Instaura** — [github.com/Prince364133/INSTAURA-WEB](https://github.com/Prince364133/INSTAURA-WEB)
+Made for **Instaura** — [github.com/ashmeets10/INSTAURA-WEB](https://github.com/ashmeets10/INSTAURA-WEB)
